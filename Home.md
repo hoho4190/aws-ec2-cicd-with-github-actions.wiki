@@ -26,7 +26,7 @@ GitHub 저장소의 `main` 브런치에 Push가 발생하면 GitHub Actions에�
 - AWS EC2
 	- OS: Amazon linux 2
 	- 리전: ap-northeast-2(서울)
-	- user: ec2-usr(기본 사용자 `/home/ec2-user` 그대로)
+	- user: ec2-user(기본 사용자 `/home/ec2-user` 그대로)
 	- 보안 그룹: REST API TCP 포트 18080(local)번, 8080(prod)번 인바운드 규칙에 추가
 
 위처럼 생성하였다는 가정 하에 설정 진행할 예정
